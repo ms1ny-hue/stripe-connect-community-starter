@@ -23,8 +23,7 @@ stripe payment_intents retrieve pi_replace_me
 The first three get a local webhook test running. The last two help you inspect
 what happened instead of guessing.
 
-Starter repository:
-https://github.com/ms1ny-hue/stripe-connect-community-starter
+[Open the Stripe Connect Community Starter](https://github.com/ms1ny-hue/stripe-connect-community-starter).
 
 This is an educational community resource, not an official Stripe publication
 or production-ready integration. Please use test mode.
